@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero de control · Funciones, temas e instancias · DNP</title>
+<meta name="description" content="Tablero de control de la matriz de funciones, temas, instancias y brechas frente al Decreto 1893 de 2021 (DIDE, SDP, SCTI).">
+<link rel="icon" href="logo-dnp.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <img class="ribbon" src="bandera.png" alt="" aria-hidden="true">
+  <div class="hero-inner">
+    <div class="hero-title">
+      <h1>Tablero de control</h1>
+      <p>Funciones, temas e instancias de participación · Decreto 1893 de 2021</p>
+      <div class="meta"><b>DIDE · SDP · SCTI</b> &nbsp;|&nbsp; Noviembre de 2026</div>
+    </div>
+    <img class="logo" src="logo-dnp.png" alt="DNP – Departamento Nacional de Planeación">
+  </div>
+  <div class="tricolor" aria-hidden="true"><i></i><i></i><i></i></div>
+</header>
+
+<nav class="agenda" aria-label="Secciones del tablero">
+  <ul>
+    <li><a href="#temas"><span>1</span>Temas</a></li>
+    <li><a href="#funciones"><span>2</span>Funciones</a></li>
+    <li><a href="#instancias"><span>3</span>Instancias</a></li>
+    <li><a href="#decreto"><span>4</span>Decreto</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="kpis" id="kpis" aria-label="Indicadores generales"></div>
+
+  <section class="panel" id="temas" aria-labelledby="h-temas">
+    <div class="sec-head"><div class="sec-num">1</div><div><h2 id="h-temas">Temas</h2><p>Relación entre cada persona, su dependencia y los temas que atiende. Filtra por dependencia, persona o tema; haz clic en cualquier nodo para resaltar sus relaciones.</p></div></div>
+    <div class="sec-rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="temas-root"></div>
+  </section>
+
+  <section class="panel" id="funciones" aria-labelledby="h-funciones">
+    <div class="sec-head"><div class="sec-num">2</div><div><h2 id="h-funciones">Funciones</h2><p>Similitud promedio de las funciones de cada persona frente a su materialización diaria (léxica, semántica y combinada) y nivel de alineación. Navega y resume por dependencia, persona o función.</p></div></div>
+    <div class="sec-rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="funciones-root"></div>
+  </section>
+
+  <section class="panel" id="instancias" aria-labelledby="h-instancias">
+    <div class="sec-head"><div class="sec-num">3</div><div><h2 id="h-instancias">Instancias</h2><p>Instancias de participación y las personas vinculadas a cada una, con el estado y el detalle de las alertas de cierre 2026 / inicio 2027.</p></div></div>
+    <div class="sec-rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="instancias-root"></div>
+  </section>
+
+  <section class="panel" id="decreto" aria-labelledby="h-decreto">
+    <div class="sec-head"><div class="sec-num">4</div><div><h2 id="h-decreto">Decreto 1893 de 2021</h2><p>Brechas de materialización de las funciones de los artículos 26, 27 y 28 frente a lo reportado en los 33 archivos.</p></div></div>
+    <div class="sec-rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="decreto-root"></div>
+  </section>
+</main>
+
+<footer><div class="in"><span>Fuente: matrices Excel de Temas, Funciones, Instancias y Decreto · Departamento Nacional de Planeación</span><a href="https://www.dnp.gov.co" rel="noopener">www.dnp.gov.co</a></div></footer>
+
+<script src="vis-network.min.js"></script>
+<script src="data.js"></script>
+<script src="util.js"></script>
+<script src="temas.js"></script>
+<script src="funciones.js"></script>
+<script src="instancias.js"></script>
+<script src="decreto.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
